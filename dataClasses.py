@@ -118,6 +118,7 @@ class Camera:
     id: int
     pose: Pose
     intrinsics: np.ndarray
+    path: str = ""
 
 @dataclass
 class TiePoint:
